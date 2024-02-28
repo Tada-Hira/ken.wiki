@@ -20,3 +20,9 @@ name: "myassess",    uid: "myassess",    secret: "secret", purpose: "myassess"
 name: "tabdri_live", uid: "tabdri_live", secret: "secret", purpose: "tabdri_live"
 name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 ```
+
+## Postman設定
+[タブドリ]ログインのステートメントの確認の場合
+<br>
+1. `POST http://localhost:3001/api/v1/tabdri_live/login`
+![1](https://github.com/Tada-Hira/ken/assets/146853039/17a6d683-e5fb-4587-bcda-e8953349e632)
