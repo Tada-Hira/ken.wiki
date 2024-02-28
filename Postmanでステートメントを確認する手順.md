@@ -24,5 +24,16 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 ## Postman設定
 [タブドリ]ログインのステートメントの確認の場合
 <br>
-1. `POST http://localhost:3001/api/v1/tabdri_live/login`
+1. `POST http://localhost:3001/api/v1/tabdri_live/login`を設定
 ![1](https://github.com/Tada-Hira/ken/assets/146853039/17a6d683-e5fb-4587-bcda-e8953349e632)
+<br>
+2.Body → raw　にサンプルデータを設定
+<br>
+
+サンプルデータは`spec/fixtures/files/tabdri_live/login/001_example.json`を参照
+```
+{
+  "student_uuid": "97fd1b85-acb7-585a-9260-8248dbc3380a",
+  "loggedin_at": 1610000000
+}
+```
