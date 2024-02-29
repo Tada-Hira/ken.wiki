@@ -33,7 +33,14 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 ![2](https://github.com/Tada-Hira/ken/assets/146853039/bea0a8c0-6417-44d7-86c0-5e079d31da6e)
 
 <br>
-3.Bodyタブ → raw　にサンプルデータを設定
+3.Configure New Tokenに各値を設定
+<br>
+Token Name 「tabdri_live」を入力
+<br>
+Grant type 「Client Credentials」を選択
+
+<br>
+4.Bodyタブ → raw　にサンプルデータを設定
 <br>
 
 サンプルデータは`spec/fixtures/files/tabdri_live/login/001_example.json`を参照
