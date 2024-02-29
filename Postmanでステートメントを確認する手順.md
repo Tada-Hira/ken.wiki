@@ -33,6 +33,7 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 ![2](https://github.com/Tada-Hira/ken/assets/146853039/bea0a8c0-6417-44d7-86c0-5e079d31da6e)
 
 <br>
+
 3.Configure New Tokenに各値を設定
 <br>
 
@@ -57,6 +58,7 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 「secret」を入力
 <br>
 ![3](https://github.com/Tada-Hira/ken/assets/146853039/8b0d5b49-de78-48ca-b3d6-3e59ca69c0b0)
+
 <br>
 
 4.一番下にある「Get New Access Token」をクリックするとアクセストークンが生成される
@@ -67,12 +69,11 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 5.アクセストークンが生成されたら、「Use Token」をクリック
 <br>
 ![5](https://github.com/Tada-Hira/ken/assets/146853039/ecee82e0-5f9e-4539-b7dc-83243b1efb04)
-<br>
 
 <br>
+
 6.Bodyタブ → raw　にサンプルデータを設定
 <br>
-
 サンプルデータは`spec/fixtures/files/tabdri_live/login/001_example.json`を参照
 ```
 {
@@ -80,3 +81,6 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
   "loggedin_at": 1610000000
 }
 ```
+<br>
+![6](https://github.com/Tada-Hira/ken/assets/146853039/f79ed89f-82be-4dc8-b04f-b0ba14dd25ef)
+<br>
