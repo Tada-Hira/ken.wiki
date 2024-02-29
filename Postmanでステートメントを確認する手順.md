@@ -35,11 +35,30 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 <br>
 3.Configure New Tokenに各値を設定
 <br>
-Token Name 「tabdri_live」を入力
-<br>
-Grant type 「Client Credentials」を選択
 
+**Token Name**
 <br>
+「tabdri_live」を入力
+<br>
+**Grant type**
+<br>
+「Client Credentials」を選択
+<br>
+**Access Token URL**
+<br>
+「http\://localhost:3000/oauth/token」を入力
+<br>
+**Client ID**
+<br>
+「tabdri_live」を入力
+<br>
+**Client Secret**
+<br>
+「secret」を入力
+<br>
+
+
+
 4.Bodyタブ → raw　にサンプルデータを設定
 <br>
 
