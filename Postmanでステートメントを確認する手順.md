@@ -24,15 +24,24 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 ## Postman設定
 [タブドリ]ログインのステートメントの確認の場合
 <br>
+
+***
+
 1. `POST http://localhost:3001/api/v1/tabdri_live/login`を設定
 ![1](https://github.com/Tada-Hira/ken/assets/146853039/17a6d683-e5fb-4587-bcda-e8953349e632)
 
 <br>
 
+***
+
+
 2.Authorizationタブ → Typeで「OAuth 2.0」を選択
 ![2](https://github.com/Tada-Hira/ken/assets/146853039/bea0a8c0-6417-44d7-86c0-5e079d31da6e)
 
 <br>
+
+***
+
 
 3.Configure New Tokenに各値を設定
 <br>
@@ -61,16 +70,25 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 
 <br>
 
+***
+
+
 4.一番下にある「Get New Access Token」をクリックするとアクセストークンが生成される
 <br>
 ![4](https://github.com/Tada-Hira/ken/assets/146853039/c76e5b85-1789-41af-92e9-f82d5766f305)
+
 <br>
+
+***
+
 
 5.アクセストークンが生成されたら、「Use Token」をクリック
 <br>
 ![5](https://github.com/Tada-Hira/ken/assets/146853039/ecee82e0-5f9e-4539-b7dc-83243b1efb04)
 
 <br>
+
+***
 
 6.Bodyタブ → raw　にサンプルデータを設定 → 「Send」をクリック
 <br>
@@ -82,5 +100,6 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 }
 ```
 ![6](https://github.com/Tada-Hira/ken/assets/146853039/6bf64ac1-632d-44d7-82fd-4d5ac52ca6e1)
-
+### ↓
+![6-1](https://github.com/Tada-Hira/ken/assets/146853039/10a3bb14-4419-4e16-993a-594ce87ddfe0)
 
