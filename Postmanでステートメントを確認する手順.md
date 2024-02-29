@@ -57,10 +57,15 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 「secret」を入力
 <br>
 ![3](https://github.com/Tada-Hira/ken/assets/146853039/8b0d5b49-de78-48ca-b3d6-3e59ca69c0b0)
+<br>
+
+4.一番下にある「Get New Access Token」をクリック
+<br>
+![4](https://github.com/Tada-Hira/ken/assets/146853039/c76e5b85-1789-41af-92e9-f82d5766f305)
 
 
-
-4.Bodyタブ → raw　にサンプルデータを設定
+<br>
+5.Bodyタブ → raw　にサンプルデータを設定
 <br>
 
 サンプルデータは`spec/fixtures/files/tabdri_live/login/001_example.json`を参照
