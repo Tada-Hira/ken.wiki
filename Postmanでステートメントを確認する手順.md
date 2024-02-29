@@ -72,7 +72,7 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 
 <br>
 
-6.Bodyタブ → raw　にサンプルデータを設定
+6.Bodyタブ → raw　にサンプルデータを設定 → 「Send」をクリック
 <br>
 サンプルデータは`spec/fixtures/files/tabdri_live/login/001_example.json`を参照
 ```
@@ -81,6 +81,6 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
   "loggedin_at": 1610000000
 }
 ```
-<br>
-![6](https://github.com/Tada-Hira/ken/assets/146853039/f79ed89f-82be-4dc8-b04f-b0ba14dd25ef)
-<br>
+![6](https://github.com/Tada-Hira/ken/assets/146853039/6bf64ac1-632d-44d7-82fd-4d5ac52ca6e1)
+
+
