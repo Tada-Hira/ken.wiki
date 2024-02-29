@@ -26,8 +26,14 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 <br>
 1. `POST http://localhost:3001/api/v1/tabdri_live/login`を設定
 ![1](https://github.com/Tada-Hira/ken/assets/146853039/17a6d683-e5fb-4587-bcda-e8953349e632)
+
 <br>
-2.Body → raw　にサンプルデータを設定
+
+2.Authorizationタブ → Typeで「OAuth 2.0」を選択
+![2](https://github.com/Tada-Hira/ken/assets/146853039/bea0a8c0-6417-44d7-86c0-5e079d31da6e)
+
+<br>
+3.Bodyタブ → raw　にサンプルデータを設定
 <br>
 
 サンプルデータは`spec/fixtures/files/tabdri_live/login/001_example.json`を参照
