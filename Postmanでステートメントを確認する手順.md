@@ -56,6 +56,7 @@ name: "cogtr",       uid: "cogtr",       secret: "secret", purpose: "cogtr"
 <br>
 「secret」を入力
 <br>
+![3](https://github.com/Tada-Hira/ken/assets/146853039/8b0d5b49-de78-48ca-b3d6-3e59ca69c0b0)
 
 
 
